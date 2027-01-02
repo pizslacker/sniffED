@@ -103,6 +103,7 @@ sniffed/
 │   ├── test_decode.c       # Unit tests for valid, VLAN, and truncated frames
 │   ├── test_pcap.c         # Unit tests for .pcap write/read, endianness, and truncation
 │   └── test_ringbuf.c      # Unit tests for wrap-around, truncation, pause, and clear
+├── LICENSE                 # GPLv3 license
 ├── Makefile                # C99 build, debug (ASan/UBSan), test, and install/uninstall
 ├── README.md               # Project documentation
 └── sniffed.1               # groff manual page
